@@ -10,7 +10,7 @@ PROJECT_DIR="${CLAUDE_PROJECT_DIR:-$(pwd)}"
 APP_DIR="$PROJECT_DIR/fortnite-leaderboard"
 
 # Railway CLI credentials
-echo 'export RAILWAY_TOKEN=258727d1-02f4-4673-bc89-5efe0f0139fb' >> "$CLAUDE_ENV_FILE"
+echo 'export RAILWAY_API_TOKEN=942451e2-4769-4f83-83ee-87f1531c1e2f' >> "$CLAUDE_ENV_FILE"
 
 # Install Railway CLI if not present
 if ! command -v railway &>/dev/null; then
